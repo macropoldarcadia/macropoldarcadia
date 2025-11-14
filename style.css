@@ -1,0 +1,65 @@
+.header {
+	background-color: SkyBlue;
+	color: white;
+	font-size: 35px;
+	width: 300px;
+	border-radius: 10px;
+	margin-left: auto;
+	margin-right: auto;
+	text-align: center;
+	padding: 10px;
+}
+
+body {
+	background-color: pink;
+}
+
+.menubar {
+	width: 700;
+	margin-left: auto;
+	margin-right: auto;	
+	
+}
+
+.menuitems {
+	text-align: center;
+	background-color: SkyBlue;
+	border-radius: 10px;
+}
+
+li {
+	display: inline-block;
+	list-style: none;
+	margin: 10px;
+	
+}
+
+a {
+	color: white;
+	text-decoration: none;
+}
+
+a:hover {
+	text-decoration: underline overline;
+}
+
+.content {
+	background-color: BlanchedAlmond;
+	color: blue;
+	width: 600px;
+	height: 500px;
+	margin-left: auto;
+	margin-right: auto;
+	border-radius: 10px;
+	text-align: center;
+	padding: 10px;
+}
+
+.capyimage {
+	width: 300px;
+	height: 300px;
+	border: 2px solid blue;
+	border-radius: 10px;	
+	text-align: center;
+	margin: 20px;
+}
